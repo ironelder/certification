@@ -11,7 +11,7 @@
 | 항목 | 상태 | 비고 |
 |---|---|---|
 | 응시 자격 판정 | 완료 | 35시간 교육만 남음 |
-| 35시간 교육 | 시작 전 | 녹화 강의형, 결제 전 확인 2가지 (3절) |
+| 35시간 교육 | 시작 전 | 녹화 강의로 결정, 결제 전 개편 시험 기준 여부만 확인 (3절) |
 | 신청서용 프로젝트 목록 | 시작 전 | 교육 듣는 동안 같이 정리 |
 | PMI 응시 신청 | 시작 전 | 교육 이수 후 |
 | 시험 예약 | 시작 전 | 신청 승인 후 |
@@ -51,12 +51,12 @@
 
 ### 선택 방향
 
-- 권장: 녹화 강의형. 일정 맞추기 편하고 기준 변경 영향이 없음
-- 실시간 강의를 원하면 결제 전에 PMI 사이트 ATP 목록에서 그 기관을 확인할 것
-- 후보: PMI가 직접 파는 한국어 녹화 강의 (PMP Exam Prep Course, Korean). PMI 상품 페이지가 자동 조회를 막아서(403) 내용 확인 못 함
-- 결제 전 상품 페이지에서 확인할 것 2가지
-  1. 35 contact hours 를 인정한다는 문구가 있는지
-  2. 2026-07-09 개편 시험(새 출제 기준) 기준으로 만든 과정인지
+- 결정 (2026-12-18): 녹화 강의. 12/21부터 바로 시작할 수 있고, 12/1 기준 변경과 상관없이 인정됨
+- 실시간 강의를 고르지 않은 이유: ATP 기관의 개강일에 맞춰야 해서 연휴에 개강하는 과정이 없으면 PMI 신청과 이후 일정이 같이 밀림. 보통 더 비쌈
+- 후보: PMI가 직접 파는 한국어 녹화 강의 2종. PMI 페이지는 자동 조회가 막혀서(403) 검색 결과 요약으로 확인함
+  - el328 (PMP Exam Prep Course, Korean): 35시간, 35 PDU, 원하는 때 수강
+  - el124 (PMP Exam Prep Course, ko): 자기주도 온라인, PMP 출제 기준을 따르고 35시간 교육 요건에 들어감
+- 결제 전 상품 페이지에서 확인할 것: 2026-07-09 개편 시험(새 출제 기준) 기준으로 만든 과정인지. 두 상품 중 개편 기준인 쪽을 고름
 - 이 문서의 단계 수업(6절)은 35시간에 들어가지 않음
 
 ---
@@ -162,7 +162,8 @@
 - [x] 주당 공부 시간 정하기: 주 8시간
 - [x] 공부량 보완 방법 결정: 연휴 주 +8시간, 첫 모의고사 뒤 연기 판단
 - [x] 진행 방식 결정: 단계 수업
-- [ ] 35시간 과정 선택 (녹화 강의, 35시간 인정 + 개편 시험 기준 확인)
+- [x] 35시간 교육 방식 결정: 녹화 강의
+- [ ] 수강할 녹화 과정 고르기 (el328 / el124 중 개편 시험 기준인 쪽)
 - [ ] 35시간 교육 이수, 수료증 보관
 - [ ] 신청서용 프로젝트 목록 작성 (기간 겹침 없이 36개월 이상)
 - [ ] PMI 회원 가입 여부 결정 (응시료 차이 비교)
@@ -182,7 +183,7 @@
 | 경력 인정 기간 | PMI 페이지 8년, 외부 글 10년 | PMI 핸드북 최신판 |
 | 응시료 | $425 / $675 가 다수, 다른 금액도 있음 | PMI 사이트 |
 | 한국어 번역 지원 | 외부 가이드 1건만 근거 | 응시 신청 화면 |
-| PMI 한국어 녹화 강의 | 상품 페이지가 자동 조회를 막아 확인 못 함 | 상품 페이지: 35 contact hours 문구, 개편 시험 기준 여부 |
+| PMI 한국어 녹화 강의의 개편 시험 기준 여부 | 35시간 인정은 검색 요약으로 확인됨 (el328: 35시간·35 PDU, el124: 35시간 요건 충족). 2026-07 개편 기준으로 만들었는지는 확인 못 함 | 상품 페이지 (브라우저로 열기) |
 | 출제 기준(ECO) 과제 목록 | 외부 자료마다 과제 수가 다름 (26개 / 35개 / 39개) | PMI 공식 ECO 문서 |
 | 문항 수 | PMI 페이지 180문항, 외부 글 185문항 | PMI 시험 안내 (PMI 수치를 따름) |
 | 개편 시험의 PMBOK 판 | 8판 기준이라는 말은 PMI 외 자료 | PMI ECO 또는 시험 안내 |
@@ -203,6 +204,8 @@
 - [PMP exam language aid options (SimpliAxis)](https://www.simpliaxis.com/resources/pmp-exam-language-aid-options)
 - [PMP Exam Prep Course – Korean (PMI Shop)](https://www.pmi.org/shop/p-/elearning/project-management-professional-pmp-exam-prep-course-korean/el328)
 - [PMP Practice Exam – Korean (PMI Shop)](https://www.pmi.org/shop/p-/elearning/project-management-professional-pmp-practice-exam-korean/el331)
+- [PMP Exam Prep Course – ko, el124 (PMI Shop)](https://www.pmi.org/shop/p-/elearning/project-management-professional-(pmp)-exam-prep-course---ko/el124)
+- [Find your trusted training partner (PMI ATP)](https://www.pmi.org/atp)
 - [PMBOK Guide (PMI)](https://www.pmi.org/standards/pmbok)
 - [2027 설 연휴 2월 6일 ~ 9일 (톱스타뉴스)](https://www.topstarnews.net/news/articleView.html?idxno=16291365)
 - [2027년 월력요항 (KB Think)](https://kbthink.com/life/daily/2027-calendar-holidays.html)
@@ -215,3 +218,4 @@
 |---|---|
 | 2026-12-18 | 최초 작성: 자격 판정, 시험 정보, 35시간 교육 기준, 일정 후보 |
 | 2026-12-18 | 일정 확정: 3월 중순 응시, 연휴 주 16시간 포함 합계 약 120시간, 월 ~ 일 기준 일정표, 단계 수업 15강 추가, 미확인 항목 추가 |
+| 2026-12-18 | 35시간 교육 = 녹화 강의로 결정, 한국어 과정 2종 정보 반영, 미확인 표 갱신 (남은 확인: 개편 시험 기준 여부) |
